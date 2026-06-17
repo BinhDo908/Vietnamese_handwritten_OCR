@@ -1,0 +1,17 @@
+# Core
+numpy==1.26.4
+tensorflow>=2.12
+opencv-python
+matplotlib
+tqdm
+
+# CTC decoding with a language model
+pyctcdecode
+editdistance
+
+# Data download
+gdown
+
+# KenLM is built from source inside the notebook (Section 7).
+# To install the Python bindings directly:
+#   pip install https://github.com/kpu/kenlm/archive/master.zip

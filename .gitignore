@@ -1,0 +1,40 @@
+# Data & generated artifacts
+artifacts/
+vietnamese_hcr/
+logs/
+kenlm/
+*.zip
+*.h5
+*.weights.h5
+*.arpa
+*.klm
+
+# Datasets / large folders (track via external storage instead)
+DATA/
+Material/
+Vietnamese_OCR/
+
+# Secrets & local config
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Editor / OS
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Scratch
+_*.txt
+_*.py
+
+# Superseded / not for publication (the old notebook still contains a leaked token)
+OCR_CRNN_with_KenLM_1 (3).ipynb
+ocr.ipynb
+index.html
